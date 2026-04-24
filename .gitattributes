@@ -1,2 +1,4 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+# UE项目大文件规则
+# Git LFS rules for Unreal Engine project
